@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import erp from "../assets/Heroerp.png";
 import clients from "../assets/Clients.png";
 import dashboard from "../assets/Dashboard erp.png";
-import invoices from "../assets/invoices.png";
+import invoices from "../assets/Invoices.png";
 
 export default function ERPPlatform() {
   return (
